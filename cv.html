@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Yosep Tegar Ireoko</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --ink-muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --line: #e2e8f0;
+      --bg: #f1f5f9;
+      --paper: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding: 28px 16px 60px;
+    }
+
+    .toolbar {
+      max-width: 840px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      transition: all 0.2s;
+    }
+
+    .toolbar-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .toolbar-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .toolbar-btn.primary:hover {
+      background: #1e40af;
+      color: #fff;
+    }
+
+    .sheet {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 44px 48px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .cv-header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .cv-role {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    .cv-meta {
+      text-align: right;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      display: grid;
+      gap: 3px;
+    }
+
+    .cv-meta a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .cv-section {
+      margin-bottom: 22px;
+    }
+
+    .cv-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-section-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 12px;
+    }
+
+    .summary {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      text-align: justify;
+    }
+
+    .item {
+      margin-bottom: 14px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .item-period {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .item-sub {
+      font-size: 0.84rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .item-list {
+      margin-left: 18px;
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+      display: grid;
+      gap: 3px;
+    }
+
+    .skills-table {
+      display: grid;
+      gap: 8px;
+      font-size: 0.86rem;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 205px 1fr;
+      gap: 12px;
+    }
+
+    .skill-row strong {
+      color: var(--ink);
+    }
+
+    .skill-row span {
+      color: var(--ink-soft);
+    }
+
+    .badge-inline {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 680px) {
+      .sheet {
+        padding: 26px 22px;
+      }
+
+      .cv-meta {
+        text-align: left;
+      }
+
+      .skill-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 12mm 14mm;
+      }
+
+      body {
+        background: #fff;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .sheet {
+        max-width: 100%;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      .cv-header h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="toolbar-btn">← Kembali ke Portofolio</a>
+    <div style="display:flex; gap:10px;">
+      <a href="https://github.com/yoseptegar6-debug" target="_blank" rel="noopener" class="toolbar-btn">GitHub</a>
+      <button type="button" class="toolbar-btn primary" onclick="window.print()">🖨️ Cetak / Simpan PDF (A4)</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <!-- HEADER -->
+    <header class="cv-header">
+      <div>
+        <h1>Yosep Tegar Ireoko</h1>
+        <div class="cv-role">Industrial Engineering · Full-Stack, Android &amp; Systems Builder</div>
+      </div>
+      <div class="cv-meta">
+        <div>Pontianak, Kalimantan Barat, Indonesia</div>
+        <div>GitHub: <a href="https://github.com/yoseptegar6-debug" target="_blank" rel="noopener">github.com/yoseptegar6-debug</a></div>
+        <div>Portofolio: <a href="https://yoseptegar6-debug.github.io/portofolio-pertama-saya/" target="_blank" rel="noopener">yoseptegar6-debug.github.io/portofolio-pertama-saya</a></div>
+      </div>
+    </header>
+
+    <!-- RINGKASAN -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Ringkasan Profil</h2>
+      <p class="summary">
+        Mahasiswa S1 Teknik Industri Universitas Tanjungpura dengan keahlian lintas disiplin dalam rekayasa sistem, simulasi kejadian diskrit (<em>Discrete Event Simulation</em>), optimasi logistik pelabuhan, serta pengembangan perangkat lunak praktis. Berpengalaman merancang dan merilis aplikasi produksi end-to-end — mencakup aplikasi Android native, sistem ERP kasir/gudang/audit anti-selisih berbasis Python FastAPI, pemindai keamanan URL Windows, dan sistem automasi multi-agent AI.
+      </p>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Pendidikan</h2>
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">S1 Teknik Industri — Fakultas Teknik, Universitas Tanjungpura (UNTAN)</div>
+          <div class="item-period">2021 – 2026</div>
+        </div>
+        <div class="item-sub">Pontianak, Kalimantan Barat · NIM D1061211001</div>
+        <ul class="item-list">
+          <li><strong>Skripsi:</strong> <em>"Pengembangan Skenario Bongkar Muat Kontainer untuk Mengurangi Waiting Time Menggunakan Simulasi pada Pelabuhan Petikemas Dwikora"</em>.</li>
+          <li>Memodelkan sistem antrean kapal, BOR/YOR, dan utilisasi <em>Quay Container Crane</em> (QCC) menggunakan <strong>Rockwell ARENA</strong> untuk mengevaluasi skenario penambahan alat bongkar muat.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROYEK & PENGALAMAN TEKNIS -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Proyek &amp; Pengalaman Implementasi Sistem</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Toko Bangunan Hosana — Sistem Kasir, Gudang, Ekspedisi &amp; Audit Stok <span class="badge-inline">Beta v0.1.0 · Private</span></div>
+          <div class="item-period">2026</div>
+        </div>
+        <div class="item-sub">Python 3.12 · FastAPI · SQLite · Multi-Cabang (Pontianak &amp; Parindu Bodok, Sanggau)</div>
+        <ul class="item-list">
+          <li>Merancang sistem operasional hulu-ke-hilir (Gudang → Surat Jalan Ekspedisi → Konfirmasi Kedatangan → POS Kasir) untuk mencegah kebocoran dan selisih stok.</li>
+          <li>Membangun deteksi otomatis selisih penerimaan barang (<code>DITERIMA_SELISIH</code>), kalkulasi kerugian Rupiah, serta <em>Activity Tracker</em> per akun, jabatan, dan lokasi.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">BEOSKOP — Aplikasi Pemutar Video Android Lokal, Google Drive &amp; TMDB <span class="badge-inline">v1.2.0 · Public APK</span></div>
+          <div class="item-period">2026</div>
+        </div>
+        <div class="item-sub">Android · Media3 ExoPlayer · Google Drive API · TMDB API · Room DB · WorkManager</div>
+        <ul class="item-list">
+          <li>Membangun pemutar video lokal 100% offline dengan UI sinematik, dukungan streaming Google Drive (Range seek &amp; auto-refresh token), dan unduhan latar belakang dengan konfirmasi kuota seluler.</li>
+          <li>Mengimplementasikan pengambilan metadata otomatis TMDB dengan enkripsi API key menggunakan Android Keystore AES-256-GCM dan migrasi database aman.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">WebShield — Pemindai Keamanan URL, Trojan &amp; Malware Windows <span class="badge-inline">v1.0.0 · Public .EXE</span></div>
+          <div class="item-period">2026</div>
+        </div>
+        <div class="item-sub">Python 3.12 (Zero-Deps) · SSL/TLS Inspector · URLhaus · VirusTotal API v3</div>
+        <ul class="item-list">
+          <li>Mengembangkan mesin deteksi 4 lapis secara pasif (tanpa eksekusi JS/unduh file) untuk mengidentifikasi Trojan, Fake PDF, Phishing, Malvertising, dan Cryptojacking dengan skor risiko 0–100.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">FMM27 Legend Editor — Zero-Shift Binary Save Patcher <span class="badge-inline">v1.0.0 · ~33 KB APK</span></div>
+          <div class="item-period">2026</div>
+        </div>
+        <div class="item-sub">Java (Native Android SDK) · Binary Reverse Engineering · Android SAF</div>
+        <ul class="item-list">
+          <li>Melakukan reverse-engineering struktur biner file save <code>.fms</code> (~77 MB) dan membangun patcher in-place <em>zero-shift</em> (0 byte bergeser) untuk menyuntikkan 60 pemain Legend tanpa root.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Alpha Scalp Agents — Sistem Automasi Trading Multi-Agent AI 24/7 <span class="badge-inline">Private System</span></div>
+          <div class="item-period">2026</div>
+        </div>
+        <div class="item-sub">Python · Gemini AI · Binance Futures API · Web Dashboard</div>
+        <ul class="item-list">
+          <li>Merancang arsitektur 6 Agent AI (Scanner, Fundamental/Sentimen, Technical MTF, Consensus Debate, Risk Gatekeeper deterministik, dan Execution Manager) lengkap dengan mode Paper/Testnet dan Emergency Kill Switch.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Keahlian Teknis &amp; Rekayasa</h2>
+      <div class="skills-table">
+        <div class="skill-row">
+          <strong>Bahasa &amp; Backend</strong>
+          <span>Python 3.12, FastAPI, Java (Android SDK), HTML/CSS/JavaScript, SQLite, PowerShell</span>
+        </div>
+        <div class="skill-row">
+          <strong>Android &amp; Sistem</strong>
+          <span>Media3 ExoPlayer, Room DB, WorkManager, Android SAF, Keystore AES-256-GCM, Binary Parsing</span>
+        </div>
+        <div class="skill-row">
+          <strong>Teknik Industri</strong>
+          <span>Discrete Event Simulation (Rockwell ARENA), Analisis Antrean &amp; Logistik Pelabuhan, Audit Stok, Microsoft Excel &amp; Visio</span>
+        </div>
+        <div class="skill-row">
+          <strong>Keamanan &amp; AI</strong>
+          <span>URL/SSL Passive Inspection, Threat Intelligence (URLhaus, VirusTotal), Gemini AI Multi-Agent Workflow, Git/GitHub</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
