@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yosep Tegar Ireoko — Portfolio &amp; CV</title>
-  <meta name="description" content="Portofolio profesional &amp; CV Yosep Tegar Ireoko — Teknik Industri Universitas Tanjungpura &amp; Software Builder (Android, Python/FastAPI, Cybersecurity, AI Automation, Arena Simulation)." />
+  <meta name="description" content="Portofolio profesional &amp; CV Yosep Tegar Ireoko — S1 Teknik Industri UNTAN, Asisten Lab OSI, Ketua HMTI UNTAN, Pengalaman Logistik &amp; Maintenance, serta Software Builder." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -13,7 +13,6 @@
       --bg: #070b14;
       --bg-elevated: #0d1322;
       --card: rgba(17, 24, 39, 0.72);
-      --card-solid: #111827;
       --border: rgba(148, 163, 184, 0.14);
       --border-strong: rgba(59, 130, 246, 0.35);
       --text: #f1f5f9;
@@ -28,11 +27,7 @@
       --maxw: 1140px;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -47,10 +42,7 @@
       background-size: 100% 100%, 100% 100%, 28px 28px;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .container {
       width: 100%;
@@ -103,7 +95,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 24px;
       list-style: none;
     }
 
@@ -114,15 +106,9 @@
       transition: color 0.2s;
     }
 
-    .nav-links a:hover {
-      color: var(--text);
-    }
+    .nav-links a:hover { color: var(--text); }
 
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
 
     .btn {
       display: inline-flex;
@@ -161,11 +147,7 @@
       background: rgba(59, 130, 246, 0.08);
     }
 
-    .btn-sm {
-      padding: 7px 13px;
-      font-size: 0.8rem;
-      border-radius: 8px;
-    }
+    .btn-sm { padding: 7px 13px; font-size: 0.8rem; border-radius: 8px; }
 
     .menu-toggle {
       display: none;
@@ -179,13 +161,11 @@
     }
 
     /* HERO */
-    .hero {
-      padding: 84px 0 64px;
-    }
+    .hero { padding: 80px 0 60px; }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.35fr 0.85fr;
+      grid-template-columns: 1.32fr 0.88fr;
       gap: 44px;
       align-items: center;
     }
@@ -201,7 +181,7 @@
       color: #6ee7b7;
       font-size: 0.78rem;
       font-weight: 600;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .status-dot {
@@ -213,7 +193,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.2rem, 4.8vw, 3.6rem);
+      font-size: clamp(2.15rem, 4.6vw, 3.45rem);
       font-weight: 800;
       line-height: 1.12;
       letter-spacing: -0.03em;
@@ -228,46 +208,42 @@
     }
 
     .hero-lead {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       color: var(--text-soft);
-      max-width: 600px;
-      margin-bottom: 28px;
+      max-width: 610px;
+      margin-bottom: 26px;
     }
 
     .hero-cta {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 36px;
+      gap: 10px;
+      margin-bottom: 34px;
     }
 
     .hero-metrics {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
-      padding-top: 24px;
+      padding-top: 22px;
       border-top: 1px solid var(--border);
     }
 
     .metric-val {
-      font-size: 1.55rem;
+      font-size: 1.5rem;
       font-weight: 800;
       color: var(--text);
       font-family: 'JetBrains Mono', monospace;
     }
 
-    .metric-label {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
+    .metric-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
 
     /* PROFILE CARD */
     .profile-card {
       background: linear-gradient(160deg, rgba(17, 24, 39, 0.92), rgba(15, 23, 42, 0.7));
       border: 1px solid var(--border);
       border-radius: 22px;
-      padding: 28px;
+      padding: 26px;
       position: relative;
       overflow: hidden;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
@@ -281,78 +257,46 @@
       background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--violet));
     }
 
-    .avatar-wrap {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 22px;
-    }
+    .avatar-wrap { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
 
     .avatar-monogram {
-      width: 68px;
-      height: 68px;
-      border-radius: 18px;
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
       background: linear-gradient(135deg, #1d4ed8, #0891b2);
       display: grid;
       place-items: center;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 1.45rem;
+      font-size: 1.35rem;
       font-weight: 700;
       color: #fff;
       border: 1px solid rgba(255, 255, 255, 0.2);
       flex-shrink: 0;
     }
 
-    .profile-name {
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
+    .profile-name { font-size: 1.15rem; font-weight: 700; }
+    .profile-sub { font-size: 0.83rem; color: var(--text-soft); }
 
-    .profile-sub {
-      font-size: 0.84rem;
-      color: var(--text-soft);
-    }
-
-    .profile-list {
-      list-style: none;
-      display: grid;
-      gap: 11px;
-      margin-bottom: 22px;
-    }
+    .profile-list { list-style: none; display: grid; gap: 10px; margin-bottom: 20px; }
 
     .profile-list li {
       display: flex;
       justify-content: space-between;
       gap: 12px;
-      font-size: 0.85rem;
-      padding-bottom: 10px;
+      font-size: 0.84rem;
+      padding-bottom: 9px;
       border-bottom: 1px dashed rgba(148, 163, 184, 0.14);
     }
 
-    .profile-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
+    .profile-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .profile-list .k { color: var(--text-muted); }
+    .profile-list .v { color: var(--text); font-weight: 600; text-align: right; }
 
-    .profile-list .k {
-      color: var(--text-muted);
-    }
-
-    .profile-list .v {
-      color: var(--text);
-      font-weight: 600;
-      text-align: right;
-    }
-
-    .focus-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
+    .focus-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .chip {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       padding: 4px 10px;
       border-radius: 999px;
       background: rgba(59, 130, 246, 0.1);
@@ -361,16 +305,14 @@
     }
 
     /* SECTIONS */
-    section {
-      padding: 72px 0;
-    }
+    section { padding: 68px 0; }
 
     .section-head {
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
       gap: 20px;
-      margin-bottom: 34px;
+      margin-bottom: 32px;
       flex-wrap: wrap;
     }
 
@@ -385,25 +327,15 @@
     }
 
     .section-title {
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
       font-weight: 800;
       letter-spacing: -0.02em;
     }
 
-    .section-desc {
-      color: var(--text-soft);
-      max-width: 620px;
-      font-size: 0.95rem;
-      margin-top: 6px;
-    }
+    .section-desc { color: var(--text-soft); max-width: 640px; font-size: 0.94rem; margin-top: 6px; }
 
     /* FILTER TABS */
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 28px;
-    }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 
     .filter-btn {
       padding: 8px 15px;
@@ -418,23 +350,11 @@
       transition: all 0.2s;
     }
 
-    .filter-btn:hover {
-      border-color: var(--border-strong);
-      color: var(--text);
-    }
-
-    .filter-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
+    .filter-btn:hover { border-color: var(--border-strong); color: var(--text); }
+    .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
 
     /* PROJECT GRID */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 
     .project-card {
       background: var(--card);
@@ -453,16 +373,14 @@
       box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
     }
 
-    .project-card.hidden {
-      display: none;
-    }
+    .project-card.hidden { display: none; }
 
     .project-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       flex-wrap: wrap;
     }
 
@@ -474,51 +392,15 @@
       letter-spacing: 0.08em;
     }
 
-    .badge {
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
-      letter-spacing: 0.02em;
-    }
+    .badge { font-size: 0.7rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+    .badge-public { background: rgba(16, 185, 129, 0.14); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-private { background: rgba(245, 158, 11, 0.14); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .badge-research { background: rgba(139, 92, 246, 0.16); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.32); }
 
-    .badge-public {
-      background: rgba(16, 185, 129, 0.14);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.3);
-    }
+    .project-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; }
+    .project-card p { color: var(--text-soft); font-size: 0.9rem; margin-bottom: 14px; }
 
-    .badge-private {
-      background: rgba(245, 158, 11, 0.14);
-      color: #fcd34d;
-      border: 1px solid rgba(245, 158, 11, 0.3);
-    }
-
-    .badge-research {
-      background: rgba(139, 92, 246, 0.16);
-      color: #c4b5fd;
-      border: 1px solid rgba(139, 92, 246, 0.32);
-    }
-
-    .project-card h3 {
-      font-size: 1.22rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-    }
-
-    .project-card p {
-      color: var(--text-soft);
-      font-size: 0.9rem;
-      margin-bottom: 16px;
-    }
-
-    .proj-highlights {
-      list-style: none;
-      display: grid;
-      gap: 6px;
-      margin-bottom: 18px;
-    }
+    .proj-highlights { list-style: none; display: grid; gap: 6px; margin-bottom: 16px; }
 
     .proj-highlights li {
       font-size: 0.83rem;
@@ -527,19 +409,9 @@
       position: relative;
     }
 
-    .proj-highlights li::before {
-      content: '▸';
-      position: absolute;
-      left: 0;
-      color: var(--accent-2);
-    }
+    .proj-highlights li::before { content: '▸'; position: absolute; left: 0; color: var(--accent-2); }
 
-    .tech-stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 20px;
-    }
+    .tech-stack { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
 
     .tech-pill {
       font-family: 'JetBrains Mono', monospace;
@@ -555,16 +427,52 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      padding-top: 16px;
+      padding-top: 15px;
       border-top: 1px solid var(--border);
     }
 
-    /* SKILLS GRID */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+    /* EXPERIENCE & ORG GRID */
+    .exp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+
+    .exp-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      position: relative;
     }
+
+    .exp-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .exp-period {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--accent-2);
+    }
+
+    .exp-type {
+      font-size: 0.7rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      color: #93c5fd;
+      font-weight: 600;
+    }
+
+    .exp-card h3 { font-size: 1.06rem; font-weight: 700; margin-bottom: 3px; }
+    .exp-org { font-size: 0.86rem; color: var(--text-soft); margin-bottom: 10px; font-weight: 500; }
+    .exp-card p { font-size: 0.86rem; color: #cbd5e1; }
+
+    /* SKILLS GRID */
+    .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 
     .skill-card {
       background: var(--card);
@@ -573,23 +481,9 @@
       padding: 24px;
     }
 
-    .skill-card h4 {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .skill-card .sub {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .skill-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .skill-card .sub { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 16px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .skill-tags span {
       font-size: 0.8rem;
@@ -608,12 +502,7 @@
       padding: 36px;
     }
 
-    .cv-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
-      margin-top: 24px;
-    }
+    .cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 24px; }
 
     .cv-block h4 {
       font-family: 'JetBrains Mono', monospace;
@@ -633,9 +522,7 @@
       margin-bottom: 18px;
     }
 
-    .timeline-item:last-child {
-      margin-bottom: 0;
-    }
+    .timeline-item:last-child { margin-bottom: 0; }
 
     .timeline-item::before {
       content: '';
@@ -648,36 +535,17 @@
       background: var(--accent);
     }
 
-    .timeline-period {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem;
-      color: var(--accent-2);
-      margin-bottom: 3px;
-    }
-
-    .timeline-title {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-
-    .timeline-org {
-      font-size: 0.86rem;
-      color: var(--text-soft);
-      margin-bottom: 6px;
-    }
-
-    .timeline-desc {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-    }
+    .timeline-period { font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; color: var(--accent-2); margin-bottom: 3px; }
+    .timeline-title { font-size: 0.98rem; font-weight: 700; margin-bottom: 2px; }
+    .timeline-org { font-size: 0.85rem; color: var(--text-soft); margin-bottom: 5px; }
+    .timeline-desc { font-size: 0.83rem; color: var(--text-muted); }
 
     /* CONTACT */
     .contact-box {
       background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(6, 182, 212, 0.1));
       border: 1px solid var(--border-strong);
       border-radius: 20px;
-      padding: 40px;
+      padding: 38px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -685,40 +553,15 @@
       flex-wrap: wrap;
     }
 
-    .contact-box h3 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
+    .contact-box h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
+    .contact-box p { color: var(--text-soft); max-width: 560px; font-size: 0.94rem; }
 
-    .contact-box p {
-      color: var(--text-soft);
-      max-width: 560px;
-      font-size: 0.94rem;
-    }
+    footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--text-muted); font-size: 0.84rem; }
 
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0;
-      color: var(--text-muted);
-      font-size: 0.84rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
     @media (max-width: 920px) {
-      .hero-grid,
-      .projects-grid,
-      .skills-grid,
-      .cv-grid {
-        grid-template-columns: 1fr;
-      }
+      .hero-grid, .projects-grid, .exp-grid, .skills-grid, .cv-grid { grid-template-columns: 1fr; }
 
       .nav-links {
         display: none;
@@ -734,22 +577,10 @@
         gap: 14px;
       }
 
-      .nav-links.open {
-        display: flex;
-      }
-
-      .menu-toggle {
-        display: inline-flex;
-      }
-
-      .hero {
-        padding: 52px 0 42px;
-      }
-
-      .cv-panel,
-      .contact-box {
-        padding: 26px;
-      }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: inline-flex; }
+      .hero { padding: 48px 0 38px; }
+      .cv-panel, .contact-box { padding: 24px; }
     }
   </style>
 </head>
@@ -763,6 +594,7 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#pengalaman">Pengalaman</a></li>
         <li><a href="#proyek">Proyek</a></li>
         <li><a href="#keahlian">Keahlian</a></li>
         <li><a href="#cv">Ringkasan CV</a></li>
@@ -783,14 +615,13 @@
         <div>
           <div class="status-pill">
             <span class="status-dot"></span>
-            Teknik Industri UNTAN · Software &amp; Systems Builder
+            Teknik Industri UNTAN · Lab Assistant OSI · Software Builder
           </div>
           <h1>
-            Membangun Sistem Nyata dari
-            <span class="gradient-text">Rekayasa Industri hingga Aplikasi Produksi.</span>
+            Menggabungkan <span class="gradient-text">Rekayasa Industri, Operasi Lapangan &amp; Software Engineering.</span>
           </h1>
           <p class="hero-lead">
-            Saya <strong>Yosep Tegar Ireoko</strong>, mahasiswa S1 Teknik Industri Universitas Tanjungpura (Pontianak) yang memadukan analisis sistem, simulasi logistik, dan pengembangan perangkat lunak lintas platform — mulai dari aplikasi Android native, sistem ERP &amp; audit stok real-time, keamanan URL Windows, hingga automasi AI.
+            Saya <strong>Yosep Tegar Ireoko</strong>, mahasiswa S1 Teknik Industri Universitas Tanjungpura (Pontianak), Asisten Laboratorium Optimisasi Sistem Industri (OSI), serta mantan Ketua Himpunan Mahasiswa Teknik Industri (HMTI UNTAN). Berpengalaman langsung di gudang logistik (Shopee &amp; Toko Hosana), <em>preventive maintenance</em> (PERUMDAM Tirta Pancur Aji), sekaligus membangun aplikasi nyata untuk Android, Windows, ERP Web, dan AI.
           </p>
           <div class="hero-cta">
             <a href="#proyek" class="btn btn-primary">Lihat Karya &amp; Proyek</a>
@@ -804,12 +635,12 @@
               <div class="metric-label">Proyek &amp; Riset Terbangun</div>
             </div>
             <div>
-              <div class="metric-val">4</div>
-              <div class="metric-label">Platform (Android, Web, Win, DES)</div>
+              <div class="metric-val">5</div>
+              <div class="metric-label">Pengalaman Kerja, Lab &amp; Magang</div>
             </div>
             <div>
-              <div class="metric-val">100%</div>
-              <div class="metric-label">Fokus Masalah Lapangan</div>
+              <div class="metric-val">3</div>
+              <div class="metric-label">Peran Kepemimpinan Organisasi</div>
             </div>
           </div>
         </div>
@@ -829,17 +660,106 @@
             <li><span class="k">Email</span><span class="v"><a href="mailto:yoseptegar6@gmail.com" style="color:#93c5fd;">yoseptegar6@gmail.com</a></span></li>
             <li><span class="k">WhatsApp</span><span class="v"><a href="https://wa.me/6285820645138" target="_blank" rel="noopener" style="color:#6ee7b7;">+62 858-2064-5138</a></span></li>
             <li><span class="k">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/in/yosep-tegar-ireoko-2698952bb/" target="_blank" rel="noopener" style="color:#93c5fd;">Yosep Tegar Ireoko</a></span></li>
-            <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/yoseptegar6-debug" target="_blank" rel="noopener" style="color:#93c5fd;">@yoseptegar6-debug</a></span></li>
+            <li><span class="k">Instagram</span><span class="v">@yoseptegarireoko</span></li>
           </ul>
           <div class="focus-tags">
+            <span class="chip">Arena Simulation</span>
             <span class="chip">Python / FastAPI</span>
-            <span class="chip">Android (Java/Kotlin)</span>
-            <span class="chip">SQLite</span>
-            <span class="chip">Rockwell Arena</span>
-            <span class="chip">Cybersecurity</span>
-            <span class="chip">AI Agents</span>
+            <span class="chip">Android Native</span>
+            <span class="chip">Warehouse &amp; Logistics</span>
+            <span class="chip">Preventive Maintenance</span>
+            <span class="chip">Leadership</span>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <!-- PENGALAMAN KERJA, MAGANG & ORGANISASI -->
+    <section id="pengalaman">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">01 / Pengalaman Lapangan &amp; Kepemimpinan</span>
+            <h2 class="section-title">Pengalaman Kerja, Magang &amp; Organisasi</h2>
+            <p class="section-desc">
+              Terjun langsung di operasional gudang, perawatan mesin industri, asisten laboratorium simulasi, hingga memimpin organisasi mahasiswa Teknik Industri.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="exp-period">Mar 2025 – Sekarang</span>
+              <span class="exp-type">Asisten Laboratorium</span>
+            </div>
+            <h3>Laboratory Assistant — Optimisasi Sistem Industri (OSI)</h3>
+            <div class="exp-org">Jurusan Teknik Industri, Universitas Tanjungpura · Pontianak</div>
+            <p>
+              Berkoordinasi dengan Kepala Lab dan dosen pembimbing dalam penyusunan materi praktikum, memandu sesi praktikum (Arena Simulation, Microsoft Access, MySQL) sesuai modul, serta mengelola administrasi praktikum harian.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="exp-period">Feb 2025 – Sekarang</span>
+              <span class="exp-type">Logistik &amp; Gudang</span>
+            </div>
+            <h3>Warehouse Worker</h3>
+            <div class="exp-org">Shopee · Pontianak (On-site)</div>
+            <p>
+              Menjalankan operasional penyortiran paket dan barang logistik secara presisi sesuai kode wilayah tujuan pengiriman dalam lingkungan kerja berkecepatan tinggi.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="exp-period">Jan 2025 – Feb 2025</span>
+              <span class="exp-type">Magang / Kerja Praktek</span>
+            </div>
+            <h3>Maintainer (Divisi Produksi &amp; Perawatan)</h3>
+            <div class="exp-org">PERUMDAM / PDAM Tirta Pancur Aji · Sanggau</div>
+            <p>
+              Melaksanakan <em>preventive maintenance</em> peralatan produksi air, termasuk penggantian <em>bearing</em> dan pelumasan dinamo mesin pompa sentrifugal bersama tim teknisi dan perawatan.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="exp-period">Sep 2023 – Feb 2025</span>
+              <span class="exp-type">Part-time · Operasional</span>
+            </div>
+            <h3>Warehouse Operator &amp; Store Cashier</h3>
+            <div class="exp-org">Toko Bangunan Hosana · Pontianak &amp; Bodok, Sanggau</div>
+            <p>
+              Mengelola penerimaan barang masuk dan pemuatan ekspedisi di Gudang Tanjung Hulu Pontianak (Sep 2023–Feb 2025), serta sebelumnya menangani kasir dan pembukuan arus kas harian di cabang Bodok (Jun–Jul 2023). Pengalaman lapangan inilah yang mendorong saya merancang sistem ERP &amp; audit stok digital.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="exp-period">Mar 2023 – Feb 2025</span>
+              <span class="exp-type">Kepemimpinan</span>
+            </div>
+            <h3>Ketua Himpunan &amp; Anggota Dept. KOMINFO</h3>
+            <div class="exp-org">HMTI UNTAN (Himpunan Mahasiswa Teknik Industri) · Pontianak</div>
+            <p>
+              Memimpin organisasi mahasiswa Teknik Industri sebagai <strong>Ketua Himpunan (2024–2025)</strong> untuk mendorong kolaborasi dan program kerja berdampak; sebelumnya aktif di <strong>Departemen KOMINFO (2023–2024)</strong> menangani desain grafis (Photoshop), fotografi, videografi, dan komunikasi visual.
+            </p>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-meta">
+              <span class="exp-period">Mei 2023 – Apr 2024</span>
+              <span class="exp-type">Organisasi &amp; Kewirausahaan</span>
+            </div>
+            <h3>Bidang Infrastruktur CAFATIFA &amp; Usaha Mandiri</h3>
+            <div class="exp-org">CAFATIFA UNTAN · Pontianak &amp; Inisiatif Usaha Sejak SMA</div>
+            <p>
+              Berkontribusi pada Bidang Infrastruktur di CAFATIFA UNTAN (2023–2024), aktif di OSIS &amp; BANTARA SMA Don Bosco Sanggau, serta membangun usaha kuliner mandiri (<em>Es Lilin, Ayam Geprek, Nasi Goreng</em>) sejak SMA untuk mengasah manajemen proses, kualitas produk, dan penjualan.
+            </p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -848,7 +768,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">01 / Karya &amp; Implementasi</span>
+            <span class="eyebrow">02 / Karya &amp; Implementasi</span>
             <h2 class="section-title">Apa Saja yang Sudah Saya Buat</h2>
             <p class="section-desc">
               Kumpulan aplikasi publik, sistem bisnis privat, dan riset simulasi yang dirancang dari kebutuhan nyata — lengkap dengan arsitektur dan tautan rilis.
@@ -968,7 +888,7 @@
               </div>
               <h3>Toko Bangunan Hosana — Sistem Kasir, Gudang &amp; Audit Stok</h3>
               <p>
-                Aplikasi manajemen operasional dan audit anti-pencurian stok real-time lintas 2 wilayah (Pontianak &amp; Parindu Bodok, Kab. Sanggau) untuk menutup celah selisih stok dari gudang, ekspedisi, hingga kasir.
+                Aplikasi manajemen operasional dan audit anti-pencurian stok real-time lintas 2 wilayah (Pontianak &amp; Parindu Bodok, Kab. Sanggau) yang dirancang langsung dari pengalaman saya bekerja di gudang &amp; kasir toko.
               </p>
               <ul class="proj-highlights">
                 <li>Alur hulu-ke-hilir atomik: Gudang → Surat Jalan (Supir &amp; Helper) → Konfirmasi Kedatangan Anti-Selisih → POS Kasir.</li>
@@ -1054,52 +974,54 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">02 / Kompetensi Teknis</span>
+            <span class="eyebrow">03 / Kompetensi Teknis &amp; Manajerial</span>
             <h2 class="section-title">Keahlian &amp; Teknologi</h2>
             <p class="section-desc">
-              Kombinasi latar belakang rekayasa sistem industri dengan kemampuan membangun aplikasi end-to-end.
+              Perpaduan keahlian Teknik Industri, operasional lapangan, pengembangan perangkat lunak, dan kepemimpinan organisasi.
             </p>
           </div>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card">
-            <h4>Software &amp; Backend Engineering</h4>
-            <p class="sub">Pengembangan API, aplikasi bisnis, &amp; automasi</p>
+            <h4>Teknik Industri &amp; Operasional</h4>
+            <p class="sub">Simulasi, perawatan mesin, &amp; manajemen gudang</p>
             <div class="skill-tags">
-              <span>Python 3.12</span>
-              <span>FastAPI</span>
-              <span>SQLite</span>
-              <span>REST API</span>
-              <span>HTML / CSS / JS</span>
-              <span>PowerShell Automation</span>
-              <span>Git &amp; GitHub</span>
+              <span>Arena Simulation (DES)</span>
+              <span>Operations Research</span>
+              <span>AutoCAD</span>
+              <span>ArcGIS Desktop</span>
+              <span>Preventive Maintenance</span>
+              <span>Warehouse &amp; Logistics</span>
+              <span>Microsoft Excel &amp; Visio</span>
             </div>
           </div>
 
           <div class="skill-card">
-            <h4>Android &amp; Systems Engineering</h4>
-            <p class="sub">Aplikasi mobile native, media, &amp; analisis sistem</p>
+            <h4>Software, Android &amp; Data</h4>
+            <p class="sub">Pengembangan aplikasi, database, &amp; keamanan</p>
             <div class="skill-tags">
-              <span>Android Native (Java/Kotlin)</span>
+              <span>Python 3.12 &amp; FastAPI</span>
+              <span>Android (Java / Kotlin)</span>
+              <span>MySQL &amp; SQLite</span>
+              <span>Microsoft Access</span>
               <span>Media3 ExoPlayer</span>
-              <span>Room &amp; WorkManager</span>
-              <span>Android SAF &amp; Keystore</span>
-              <span>Binary File Parsing</span>
-              <span>URL / SSL Security Analysis</span>
+              <span>URL / SSL Security</span>
+              <span>AI Multi-Agent Workflow</span>
             </div>
           </div>
 
           <div class="skill-card">
-            <h4>Industrial Engineering &amp; Analytics</h4>
-            <p class="sub">Optimasi proses, simulasi, &amp; pengendalian operasional</p>
+            <h4>Kepemimpinan &amp; Kreatif</h4>
+            <p class="sub">Manajemen tim, komunikasi, &amp; media visual</p>
             <div class="skill-tags">
-              <span>Rockwell ARENA (DES)</span>
-              <span>Sistem Antrean &amp; Logistik</span>
-              <span>Audit Stok &amp; Supply Chain</span>
-              <span>Pemetaan Proses (Visio)</span>
-              <span>Microsoft Excel</span>
-              <span>AI Multi-Agent Workflow</span>
+              <span>Organizational Leadership</span>
+              <span>Public Speaking</span>
+              <span>Decision-Making</span>
+              <span>Project &amp; Event Planning</span>
+              <span>Sales Management</span>
+              <span>Adobe Photoshop</span>
+              <span>Photography &amp; Visual Comm</span>
             </div>
           </div>
         </div>
@@ -1112,10 +1034,10 @@
         <div class="cv-panel">
           <div class="section-head" style="margin-bottom: 12px;">
             <div>
-              <span class="eyebrow">03 / Curriculum Vitae</span>
+              <span class="eyebrow">04 / Curriculum Vitae</span>
               <h2 class="section-title">Ringkasan CV Profesional</h2>
               <p class="section-desc">
-                Ringkasan pendidikan, riset, dan portofolio proyek utama. Klik tombol di kanan untuk membuka format CV A4 siap cetak atau simpan ke PDF.
+                Riwayat pendidikan, pengalaman lapangan, dan organisasi lengkap. Buka halaman CV format A4 untuk mencetak atau menyimpan PDF.
               </p>
             </div>
             <a href="cv.html" class="btn btn-primary">Buka &amp; Cetak CV (A4 PDF)</a>
@@ -1123,9 +1045,9 @@
 
           <div class="cv-grid">
             <div class="cv-block">
-              <h4>Pendidikan &amp; Riset</h4>
+              <h4>Pendidikan</h4>
               <div class="timeline-item">
-                <div class="timeline-period">2021 – 2026</div>
+                <div class="timeline-period">Jul 2021 – Sekarang</div>
                 <div class="timeline-title">S1 Teknik Industri</div>
                 <div class="timeline-org">Fakultas Teknik, Universitas Tanjungpura (UNTAN), Pontianak</div>
                 <div class="timeline-desc">
@@ -1133,31 +1055,31 @@
                 </div>
               </div>
               <div class="timeline-item">
-                <div class="timeline-period">Skripsi · 2026</div>
-                <div class="timeline-title">Simulasi Bongkar Muat Pelabuhan Petikemas Dwikora</div>
-                <div class="timeline-org">PT IPC Terminal Petikemas — Pelabuhan Dwikora, Pontianak</div>
+                <div class="timeline-period">Jul 2017 – Jun 2021</div>
+                <div class="timeline-title">SMA Don Bosco Sanggau</div>
+                <div class="timeline-org">Jurusan IPA (Ilmu Pengetahuan Alam) · Kab. Sanggau</div>
                 <div class="timeline-desc">
-                  Judul: <em>"Pengembangan Skenario Bongkar Muat Kontainer untuk Mengurangi Waiting Time Menggunakan Simulasi pada Pelabuhan Petikemas Dwikora"</em> menggunakan Software ARENA.
+                  Aktif di OSIS SMA Don Bosco Sanggau dan BANTARA, serta memulai inisiatif usaha mandiri sejak masa sekolah.
                 </div>
               </div>
             </div>
 
             <div class="cv-block">
-              <h4>Proyek Pilihan (End-to-End Delivery)</h4>
+              <h4>Sorotan Pengalaman &amp; Kepemimpinan</h4>
               <div class="timeline-item">
-                <div class="timeline-period">2026 · Full-Stack ERP</div>
-                <div class="timeline-title">Sistem Kasir, Gudang, Ekspedisi &amp; Audit — Toko Bangunan Hosana</div>
-                <div class="timeline-org">Python FastAPI · SQLite · Multi-Cabang Pontianak &amp; Parindu Bodok</div>
+                <div class="timeline-period">2025 – Sekarang</div>
+                <div class="timeline-title">Asisten Lab OSI (UNTAN) &amp; Warehouse Worker (Shopee)</div>
+                <div class="timeline-org">Pontianak · Simulasi Sistem Industri &amp; Operasional Gudang</div>
                 <div class="timeline-desc">
-                  Merancang sistem anti-selisih stok dan audit trail real-time dari penerimaan gudang, surat jalan ekspedisi, hingga transaksi kasir.
+                  Mengajar praktikum Arena, Access, dan MySQL sekaligus berpengalaman langsung di penyortiran logistik gudang Shopee.
                 </div>
               </div>
               <div class="timeline-item">
-                <div class="timeline-period">2026 · Android &amp; Desktop</div>
-                <div class="timeline-title">BEOSKOP (v1.2.0), WebShield (v1.0.0) &amp; FMM27 Legend Editor (v1.0.0)</div>
-                <div class="timeline-org">Public Open Releases di GitHub (@yoseptegar6-debug)</div>
+                <div class="timeline-period">2023 – 2025</div>
+                <div class="timeline-title">Magang PERUMDAM Tirta Pancur Aji &amp; Ketua HMTI UNTAN</div>
+                <div class="timeline-org">Preventive Maintenance · Kepemimpinan Organisasi · Operasional Toko Hosana</div>
                 <div class="timeline-desc">
-                  Membangun dan merilis aplikasi produksi untuk Android (APK) dan Windows (.EXE) lengkap dengan dokumentasi teknis dan halaman portofolio GitHub Pages.
+                  Menangani preventive maintenance pompa sentrifugal (Sanggau), memimpin HMTI UNTAN (2024–2025), serta mengelola gudang &amp; kasir Toko Bangunan Hosana.
                 </div>
               </div>
             </div>
@@ -1173,7 +1095,7 @@
           <div>
             <h3>Tertarik Berkolaborasi atau Merekrut?</h3>
             <p>
-              Terbuka untuk peluang di bidang Teknik Industri, Sistem &amp; Data Logistik, maupun pengembangan aplikasi Web/Android/Automasi. Hubungi langsung via Email, WhatsApp, atau LinkedIn.
+              Terbuka untuk peluang di bidang Teknik Industri, Supply Chain &amp; Logistik, Maintenance, maupun pengembangan aplikasi Web/Android/Automasi. Hubungi langsung via WhatsApp, Email, atau LinkedIn.
             </p>
           </div>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
@@ -1195,17 +1117,11 @@
   </footer>
 
   <script>
-    // Mobile menu toggle
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
-    menuToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
-    });
-    navLinks.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => navLinks.classList.remove('open'));
-    });
+    menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
 
-    // Project category filter
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
     filterButtons.forEach(btn => {
@@ -1215,11 +1131,8 @@
         const filter = btn.getAttribute('data-filter');
         projectCards.forEach(card => {
           const cat = card.getAttribute('data-category');
-          if (filter === 'all' || cat === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
+          if (filter === 'all' || cat === filter) card.classList.remove('hidden');
+          else card.classList.add('hidden');
         });
       });
     });
