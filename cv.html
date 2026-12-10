@@ -19,22 +19,18 @@
       --paper: #ffffff;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.5;
       padding: 28px 16px 60px;
     }
 
     .toolbar {
-      max-width: 840px;
+      max-width: 850px;
       margin: 0 auto 18px;
       display: flex;
       justify-content: space-between;
@@ -60,29 +56,17 @@
       transition: all 0.2s;
     }
 
-    .toolbar-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .toolbar-btn.primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    .toolbar-btn.primary:hover {
-      background: #1e40af;
-      color: #fff;
-    }
+    .toolbar-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .toolbar-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .toolbar-btn.primary:hover { background: #1e40af; color: #fff; }
 
     .sheet {
-      max-width: 840px;
+      max-width: 850px;
       margin: 0 auto;
       background: var(--paper);
       border: 1px solid var(--line);
       border-radius: 14px;
-      padding: 44px 48px;
+      padding: 40px 46px;
       box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
     }
 
@@ -90,22 +74,22 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 24px;
-      padding-bottom: 22px;
+      gap: 20px;
+      padding-bottom: 18px;
       border-bottom: 2px solid var(--ink);
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       flex-wrap: wrap;
     }
 
     .cv-header h1 {
-      font-size: 2rem;
+      font-size: 1.9rem;
       font-weight: 800;
       letter-spacing: -0.025em;
       line-height: 1.15;
     }
 
     .cv-role {
-      font-size: 0.96rem;
+      font-size: 0.92rem;
       font-weight: 600;
       color: var(--accent);
       margin-top: 4px;
@@ -113,53 +97,38 @@
 
     .cv-meta {
       text-align: right;
-      font-size: 0.84rem;
+      font-size: 0.81rem;
       color: var(--ink-soft);
       display: grid;
-      gap: 3px;
+      gap: 2px;
     }
 
-    .cv-meta a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
+    .cv-meta a { color: var(--accent); text-decoration: none; font-weight: 600; }
 
-    .cv-section {
-      margin-bottom: 22px;
-    }
-
-    .cv-section:last-child {
-      margin-bottom: 0;
-    }
+    .cv-section { margin-bottom: 20px; }
+    .cv-section:last-child { margin-bottom: 0; }
 
     .cv-section-title {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.12em;
       color: var(--accent);
-      padding-bottom: 6px;
+      padding-bottom: 5px;
       border-bottom: 1px solid var(--line);
-      margin-bottom: 12px;
+      margin-bottom: 11px;
     }
 
-    .summary {
-      font-size: 0.9rem;
-      color: var(--ink-soft);
-      text-align: justify;
-    }
+    .summary { font-size: 0.87rem; color: var(--ink-soft); text-align: justify; }
 
     .item {
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       page-break-inside: avoid;
       break-inside: avoid;
     }
 
-    .item:last-child {
-      margin-bottom: 0;
-    }
+    .item:last-child { margin-bottom: 0; }
 
     .item-head {
       display: flex;
@@ -169,116 +138,62 @@
       flex-wrap: wrap;
     }
 
-    .item-title {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: var(--ink);
-    }
+    .item-title { font-size: 0.93rem; font-weight: 700; color: var(--ink); }
 
     .item-period {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       color: var(--ink-muted);
       font-weight: 600;
     }
 
-    .item-sub {
-      font-size: 0.84rem;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
+    .item-sub { font-size: 0.82rem; color: var(--accent); font-weight: 600; margin-bottom: 3px; }
 
     .item-list {
-      margin-left: 18px;
-      font-size: 0.86rem;
+      margin-left: 17px;
+      font-size: 0.83rem;
       color: var(--ink-soft);
       display: grid;
-      gap: 3px;
+      gap: 2px;
     }
 
-    .skills-table {
-      display: grid;
-      gap: 8px;
-      font-size: 0.86rem;
-    }
-
-    .skill-row {
-      display: grid;
-      grid-template-columns: 205px 1fr;
-      gap: 12px;
-    }
-
-    .skill-row strong {
-      color: var(--ink);
-    }
-
-    .skill-row span {
-      color: var(--ink-soft);
-    }
+    .skills-table { display: grid; gap: 7px; font-size: 0.83rem; }
+    .skill-row { display: grid; grid-template-columns: 195px 1fr; gap: 12px; }
+    .skill-row strong { color: var(--ink); }
+    .skill-row span { color: var(--ink-soft); }
 
     .badge-inline {
       display: inline-block;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       padding: 1px 6px;
       border-radius: 4px;
       background: var(--accent-soft);
       color: var(--accent);
-      margin-left: 6px;
+      margin-left: 5px;
       vertical-align: middle;
     }
 
     @media (max-width: 680px) {
-      .sheet {
-        padding: 26px 22px;
-      }
-
-      .cv-meta {
-        text-align: left;
-      }
-
-      .skill-row {
-        grid-template-columns: 1fr;
-        gap: 2px;
-      }
+      .sheet { padding: 24px 20px; }
+      .cv-meta { text-align: left; }
+      .skill-row { grid-template-columns: 1fr; gap: 2px; }
     }
 
     @media print {
-      @page {
-        size: A4 portrait;
-        margin: 12mm 14mm;
-      }
-
-      body {
-        background: #fff;
-        padding: 0;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .toolbar {
-        display: none !important;
-      }
-
-      .sheet {
-        max-width: 100%;
-        border: none;
-        border-radius: 0;
-        padding: 0;
-        box-shadow: none;
-      }
-
-      .cv-header h1 {
-        font-size: 1.75rem;
-      }
+      @page { size: A4 portrait; margin: 11mm 13mm; }
+      body { background: #fff; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .toolbar { display: none !important; }
+      .sheet { max-width: 100%; border: none; border-radius: 0; padding: 0; box-shadow: none; }
+      .cv-header h1 { font-size: 1.7rem; }
     }
   </style>
 </head>
 <body>
   <div class="toolbar">
     <a href="index.html" class="toolbar-btn">← Kembali ke Portofolio</a>
-    <div style="display:flex; gap:10px;">
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <a href="https://www.linkedin.com/in/yosep-tegar-ireoko-2698952bb/" target="_blank" rel="noopener" class="toolbar-btn">LinkedIn</a>
       <a href="https://github.com/yoseptegar6-debug" target="_blank" rel="noopener" class="toolbar-btn">GitHub</a>
       <button type="button" class="toolbar-btn primary" onclick="window.print()">🖨️ Cetak / Simpan PDF (A4)</button>
     </div>
@@ -289,13 +204,13 @@
     <header class="cv-header">
       <div>
         <h1>Yosep Tegar Ireoko</h1>
-        <div class="cv-role">Industrial Engineering · Full-Stack, Android &amp; Systems Builder</div>
+        <div class="cv-role">Industrial Engineering · Operations, Simulation &amp; Software Builder</div>
       </div>
       <div class="cv-meta">
         <div>Pontianak, Kalimantan Barat · Sanggau, 14 Feb 2003</div>
         <div>Email: <a href="mailto:yoseptegar6@gmail.com">yoseptegar6@gmail.com</a> · WA: <a href="https://wa.me/6285820645138" target="_blank" rel="noopener">+62 858-2064-5138</a></div>
         <div>LinkedIn: <a href="https://www.linkedin.com/in/yosep-tegar-ireoko-2698952bb/" target="_blank" rel="noopener">linkedin.com/in/yosep-tegar-ireoko-2698952bb</a></div>
-        <div>GitHub: <a href="https://github.com/yoseptegar6-debug" target="_blank" rel="noopener">github.com/yoseptegar6-debug</a></div>
+        <div>GitHub: <a href="https://github.com/yoseptegar6-debug" target="_blank" rel="noopener">github.com/yoseptegar6-debug</a> · IG: @yoseptegarireoko</div>
       </div>
     </header>
 
@@ -303,8 +218,107 @@
     <section class="cv-section">
       <h2 class="cv-section-title">Ringkasan Profil</h2>
       <p class="summary">
-        Mahasiswa S1 Teknik Industri Universitas Tanjungpura dengan keahlian lintas disiplin dalam rekayasa sistem, simulasi kejadian diskrit (<em>Discrete Event Simulation</em>), optimasi logistik pelabuhan, serta pengembangan perangkat lunak praktis. Berpengalaman merancang dan merilis aplikasi produksi end-to-end — mencakup aplikasi Android native, sistem ERP kasir/gudang/audit anti-selisih berbasis Python FastAPI, pemindai keamanan URL Windows, dan sistem automasi multi-agent AI.
+        Mahasiswa S1 Teknik Industri Universitas Tanjungpura dengan minat kuat pada optimasi sistem, operasional logistik, <em>preventive maintenance</em>, dan pengembangan solusi perangkat lunak. Berpengalaman sebagai Asisten Laboratorium Optimisasi Sistem Industri (OSI), Ketua Himpunan Mahasiswa Teknik Industri (HMTI UNTAN), pekerja gudang logistik (Shopee &amp; Toko Hosana), serta magang perawatan mesin di PERUMDAM Tirta Pancur Aji Sanggau. Mampu menjembatani kebutuhan lapangan dengan pembangunan aplikasi nyata (Android, Python/FastAPI ERP, Cybersecurity Windows, dan Simulasi Arena).
       </p>
+    </section>
+
+    <!-- PENGALAMAN KERJA, MAGANG & ASISTEN LAB -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Pengalaman Kerja, Magang &amp; Asisten Laboratorium</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Laboratory Assistant — Optimisasi Sistem Industri (OSI)</div>
+          <div class="item-period">Mar 2025 – Sekarang</div>
+        </div>
+        <div class="item-sub">Jurusan Teknik Industri, Universitas Tanjungpura · Pontianak (Contract)</div>
+        <ul class="item-list">
+          <li>Berkoordinasi dengan Kepala Laboratorium dan dosen pembimbing dalam pengembangan materi serta pelaksanaan praktikum (Arena Simulation, Microsoft Access, MySQL).</li>
+          <li>Memandu sesi praktikum mahasiswa sesuai modul yang ditetapkan serta menangani administrasi operasional laboratorium harian.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Warehouse Worker</div>
+          <div class="item-period">Feb 2025 – Sekarang</div>
+        </div>
+        <div class="item-sub">Shopee · Pontianak (Contract, On-site)</div>
+        <ul class="item-list">
+          <li>Bertanggung jawab atas penyortiran paket dan barang logistik secara cepat dan akurat sesuai kode wilayah tujuan pengiriman.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Maintainer — Divisi Produksi &amp; Perawatan <span class="badge-inline">Magang / Kerja Praktek</span></div>
+          <div class="item-period">Jan 2025 – Feb 2025</div>
+        </div>
+        <div class="item-sub">PERUMDAM / PDAM Tirta Pancur Aji · Sanggau (Internship)</div>
+        <ul class="item-list">
+          <li>Melaksanakan kegiatan <em>preventive maintenance</em> pada fasilitas produksi air, meliputi penggantian <em>bearing</em> dan pelumasan dinamo mesin pompa sentrifugal bersama tim teknisi dan perawatan.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Warehouse Operator</div>
+          <div class="item-period">Sep 2023 – Feb 2025</div>
+        </div>
+        <div class="item-sub">Toko Bangunan Hosana (Gudang Tanjung Hulu) · Pontianak (Part-time)</div>
+        <ul class="item-list">
+          <li>Mengelola operasional gudang, penerimaan barang masuk, serta membantu pemuatan barang ekspedisi dari gudang Pontianak menuju toko cabang di Bodok/Sanggau.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Store Cashier</div>
+          <div class="item-period">Jun 2023 – Jul 2023</div>
+        </div>
+        <div class="item-sub">Toko Bangunan Hosana Bodok · Kab. Sanggau (Part-time)</div>
+        <ul class="item-list">
+          <li>Menangani transaksi kasir dan penyusunan pembukuan arus kas masuk/keluar operasional harian toko.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- KEPEMIMPINAN & ORGANISASI -->
+    <section class="cv-section">
+      <h2 class="cv-section-title">Kepemimpinan, Organisasi &amp; Kewirausahaan</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Ketua Himpunan (President) — HMTI UNTAN</div>
+          <div class="item-period">Mar 2024 – Feb 2025</div>
+        </div>
+        <div class="item-sub">Himpunan Mahasiswa Teknik Industri, Universitas Tanjungpura · Pontianak</div>
+        <ul class="item-list">
+          <li>Memimpin kepengurusan himpunan mahasiswa untuk mendorong kolaborasi tim, keterlibatan mahasiswa, perencanaan strategis, dan pelaksanaan program kerja berdampak.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Anggota Departemen Komunikasi &amp; Informasi (KOMINFO) — HMTI UNTAN</div>
+          <div class="item-period">Mar 2023 – Mar 2024</div>
+        </div>
+        <div class="item-sub">HMTI UNTAN · Bersertifikat Periode 2023/2024</div>
+        <ul class="item-list">
+          <li>Mengelola desain grafis (Adobe Photoshop), fotografi, videografi, dan komunikasi visual kegiatan organisasi.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Bidang Infrastruktur — CAFATIFA UNTAN &amp; Inisiatif Usaha Mandiri</div>
+          <div class="item-period">Mei 2023 – Apr 2024</div>
+        </div>
+        <div class="item-sub">Catholic Family of Technic Faculty UNTAN · Kewirausahaan sejak SMA</div>
+        <ul class="item-list">
+          <li>Aktif di Bidang Infrastruktur CAFATIFA UNTAN, serta merintis usaha kuliner mandiri (<em>Es Lilin, Ayam Geprek, Nasi Goreng</em>) sejak SMA untuk mengasah manajemen proses, kualitas produk, dan pelayanan pelanggan.</li>
+        </ul>
+      </div>
     </section>
 
     <!-- PENDIDIKAN -->
@@ -313,7 +327,7 @@
       <div class="item">
         <div class="item-head">
           <div class="item-title">S1 Teknik Industri — Fakultas Teknik, Universitas Tanjungpura (UNTAN)</div>
-          <div class="item-period">2021 – 2026</div>
+          <div class="item-period">Jul 2021 – Sekarang</div>
         </div>
         <div class="item-sub">Pontianak, Kalimantan Barat · NIM D1061211001 · 137 SKS Lulus</div>
         <ul class="item-list">
@@ -321,89 +335,71 @@
           <li><strong>Mata Kuliah Unggulan (Nilai A &amp; B+):</strong> Otomasi Sistem Produksi (A), Perancangan Sistem Terpadu (A), Analisis &amp; Estimasi Biaya (A), Organisasi &amp; Manajemen Perusahaan Industri (A), K3 (A), Statistika Industri 1 (A), Manajemen Inovasi &amp; Kewirausahaan (A), Praktikum Simulasi Sistem Industri (B+), Manajemen Proyek (B+), Pengendalian &amp; Penjaminan Mutu (B+), Sistem Manajemen Perawatan (B+), Kerja Praktek (B+).</li>
         </ul>
       </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">SMA Don Bosco Sanggau — Jurusan IPA</div>
+          <div class="item-period">Jul 2017 – Jun 2021</div>
+        </div>
+        <div class="item-sub">Kab. Sanggau, Kalimantan Barat · Aktif di OSIS &amp; BANTARA</div>
+      </div>
     </section>
 
-    <!-- PROYEK & PENGALAMAN TEKNIS -->
+    <!-- PROYEK PERANGKAT LUNAK & REKAYASA -->
     <section class="cv-section">
-      <h2 class="cv-section-title">Proyek &amp; Pengalaman Implementasi Sistem</h2>
+      <h2 class="cv-section-title">Portofolio Proyek Perangkat Lunak &amp; Sistem</h2>
 
       <div class="item">
         <div class="item-head">
           <div class="item-title">Toko Bangunan Hosana — Sistem Kasir, Gudang, Ekspedisi &amp; Audit Stok <span class="badge-inline">Beta v0.1.0 · Private</span></div>
           <div class="item-period">2026</div>
         </div>
-        <div class="item-sub">Python 3.12 · FastAPI · SQLite · Multi-Cabang (Pontianak &amp; Parindu Bodok, Sanggau)</div>
+        <div class="item-sub">Python 3.12 · FastAPI · SQLite · Multi-Cabang Pontianak &amp; Parindu Bodok</div>
         <ul class="item-list">
-          <li>Merancang sistem operasional hulu-ke-hilir (Gudang → Surat Jalan Ekspedisi → Konfirmasi Kedatangan → POS Kasir) untuk mencegah kebocoran dan selisih stok.</li>
-          <li>Membangun deteksi otomatis selisih penerimaan barang (<code>DITERIMA_SELISIH</code>), kalkulasi kerugian Rupiah, serta <em>Activity Tracker</em> per akun, jabatan, dan lokasi.</li>
+          <li>Sistem ERP anti-selisih stok dari Gudang → Surat Jalan Ekspedisi → Konfirmasi Kedatangan → POS Kasir dengan <em>Activity Tracker</em> lengkap.</li>
         </ul>
       </div>
 
       <div class="item">
         <div class="item-head">
-          <div class="item-title">BEOSKOP — Aplikasi Pemutar Video Android Lokal, Google Drive &amp; TMDB <span class="badge-inline">v1.2.0 · Public APK</span></div>
+          <div class="item-title">BEOSKOP (v1.2.0), WebShield (v1.0.0) &amp; FMM27 Legend Editor (v1.0.0) <span class="badge-inline">Public Releases</span></div>
           <div class="item-period">2026</div>
         </div>
-        <div class="item-sub">Android · Media3 ExoPlayer · Google Drive API · TMDB API · Room DB · WorkManager</div>
+        <div class="item-sub">Android (Media3 ExoPlayer, Java Native SAF) · Windows Python (.EXE) · GitHub Pages</div>
         <ul class="item-list">
-          <li>Membangun pemutar video lokal 100% offline dengan UI sinematik, dukungan streaming Google Drive (Range seek &amp; auto-refresh token), dan unduhan latar belakang dengan konfirmasi kuota seluler.</li>
-          <li>Mengimplementasikan pengambilan metadata otomatis TMDB dengan enkripsi API key menggunakan Android Keystore AES-256-GCM dan migrasi database aman.</li>
+          <li><strong>BEOSKOP:</strong> Pemutar video lokal Android offline dengan streaming Google Drive &amp; metadata otomatis TMDB (AES-256-GCM Keystore).</li>
+          <li><strong>WebShield:</strong> Pemindai keamanan URL 4 lapis pasif untuk Windows (.exe) terintegrasi URLhaus &amp; VirusTotal API v3.</li>
+          <li><strong>FMM27 Legend Editor:</strong> Aplikasi Android ~33 KB untuk patching file save biner <code>.fms</code> secara <em>zero-shift</em> tanpa root.</li>
         </ul>
       </div>
 
       <div class="item">
         <div class="item-head">
-          <div class="item-title">WebShield — Pemindai Keamanan URL, Trojan &amp; Malware Windows <span class="badge-inline">v1.0.0 · Public .EXE</span></div>
+          <div class="item-title">Alpha Scalp Agents — Sistem Automasi Trading Multi-Agent AI 24/7 <span class="badge-inline">Private</span></div>
           <div class="item-period">2026</div>
         </div>
-        <div class="item-sub">Python 3.12 (Zero-Deps) · SSL/TLS Inspector · URLhaus · VirusTotal API v3</div>
+        <div class="item-sub">Python · Gemini AI · Binance Futures API · Deterministic Risk Manager</div>
         <ul class="item-list">
-          <li>Mengembangkan mesin deteksi 4 lapis secara pasif (tanpa eksekusi JS/unduh file) untuk mengidentifikasi Trojan, Fake PDF, Phishing, Malvertising, dan Cryptojacking dengan skor risiko 0–100.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-head">
-          <div class="item-title">FMM27 Legend Editor — Zero-Shift Binary Save Patcher <span class="badge-inline">v1.0.0 · ~33 KB APK</span></div>
-          <div class="item-period">2026</div>
-        </div>
-        <div class="item-sub">Java (Native Android SDK) · Binary Reverse Engineering · Android SAF</div>
-        <ul class="item-list">
-          <li>Melakukan reverse-engineering struktur biner file save <code>.fms</code> (~77 MB) dan membangun patcher in-place <em>zero-shift</em> (0 byte bergeser) untuk menyuntikkan 60 pemain Legend tanpa root.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-head">
-          <div class="item-title">Alpha Scalp Agents — Sistem Automasi Trading Multi-Agent AI 24/7 <span class="badge-inline">Private System</span></div>
-          <div class="item-period">2026</div>
-        </div>
-        <div class="item-sub">Python · Gemini AI · Binance Futures API · Web Dashboard</div>
-        <ul class="item-list">
-          <li>Merancang arsitektur 6 Agent AI (Scanner, Fundamental/Sentimen, Technical MTF, Consensus Debate, Risk Gatekeeper deterministik, dan Execution Manager) lengkap dengan mode Paper/Testnet dan Emergency Kill Switch.</li>
+          <li>Arsitektur 6 Agent AI (Scanner, Fundamental, Technical MTF, Consensus, Risk Gatekeeper, Execution) dengan dashboard web &amp; Emergency Kill Switch.</li>
         </ul>
       </div>
     </section>
 
     <!-- KEAHLIAN -->
     <section class="cv-section">
-      <h2 class="cv-section-title">Keahlian Teknis &amp; Rekayasa</h2>
+      <h2 class="cv-section-title">Keahlian Teknis &amp; Manajerial</h2>
       <div class="skills-table">
         <div class="skill-row">
-          <strong>Bahasa &amp; Backend</strong>
-          <span>Python 3.12, FastAPI, Java (Android SDK), HTML/CSS/JavaScript, SQLite, PowerShell</span>
+          <strong>Teknik Industri &amp; Operasi</strong>
+          <span>Arena Simulation (DES), Operations Research, AutoCAD, ArcGIS Desktop, Preventive Maintenance, Warehouse &amp; Logistics, Audit Stok, Microsoft Excel &amp; Visio</span>
         </div>
         <div class="skill-row">
-          <strong>Android &amp; Sistem</strong>
-          <span>Media3 ExoPlayer, Room DB, WorkManager, Android SAF, Keystore AES-256-GCM, Binary Parsing</span>
+          <strong>Software &amp; Data</strong>
+          <span>Python 3.12, FastAPI, Java/Kotlin (Android SDK, Media3 ExoPlayer), MySQL, SQLite, Microsoft Access, HTML/CSS/JS, URL/SSL Security, Git &amp; GitHub</span>
         </div>
         <div class="skill-row">
-          <strong>Teknik Industri</strong>
-          <span>Discrete Event Simulation (Rockwell ARENA), Analisis Antrean &amp; Logistik Pelabuhan, Audit Stok, Microsoft Excel &amp; Visio</span>
-        </div>
-        <div class="skill-row">
-          <strong>Keamanan &amp; AI</strong>
-          <span>URL/SSL Passive Inspection, Threat Intelligence (URLhaus, VirusTotal), Gemini AI Multi-Agent Workflow, Git/GitHub</span>
+          <strong>Kepemimpinan &amp; Media</strong>
+          <span>Organizational Leadership, Public Speaking, Decision-Making, Project &amp; Event Planning, Sales Management, Teamwork, Adobe Photoshop, Photography</span>
         </div>
       </div>
     </section>
